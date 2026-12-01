@@ -1,0 +1,102 @@
+{
+  "raw_rows": 4424,
+  "raw_columns": 37,
+  "clean_rows": 4424,
+  "missing": 0,
+  "duplicates": 0,
+  "outcomes": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "regression_rows": 3554,
+  "reg_train": 2843,
+  "reg_test": 711,
+  "classification_rows": 3630,
+  "clf_train": 2904,
+  "clf_test": 726,
+  "regression": {
+    "Mean baseline": {
+      "MSE": 1.8533703684524547,
+      "RMSE": 1.3613854591747536,
+      "MAE": 1.097323027769506,
+      "R2": -0.00045169646707821087
+    },
+    "Linear Regression": {
+      "MSE": 1.1250968704259852,
+      "RMSE": 1.060705835953581,
+      "MAE": 0.8336804571987768,
+      "R2": 0.39267126966783983
+    }
+  },
+  "classification": {
+    "Majority baseline": {
+      "Accuracy": 0.6088154269972452,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "TN": 442.0,
+      "FP": 0.0,
+      "FN": 284.0,
+      "TP": 0.0
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.8484848484848485,
+      "Precision": 0.7861842105263158,
+      "Recall": 0.8415492957746479,
+      "F1": 0.8129251700680272,
+      "TN": 377.0,
+      "FP": 65.0,
+      "FN": 45.0,
+      "TP": 239.0
+    },
+    "Decision Tree": {
+      "Accuracy": 0.8429752066115702,
+      "Precision": 0.7931034482758621,
+      "Recall": 0.8098591549295775,
+      "F1": 0.8013937282229965,
+      "TN": 382.0,
+      "FP": 60.0,
+      "FN": 54.0,
+      "TP": 230.0
+    }
+  },
+  "preferred": "Logistic Regression",
+  "logistic_cv": 0.8152649885838825,
+  "tree_cv": 0.8023157088192825,
+  "logistic_params": {
+    "model__C": 0.1,
+    "model__class_weight": "balanced"
+  },
+  "tree_params": {
+    "model__class_weight": "balanced",
+    "model__max_depth": 8,
+    "model__min_samples_leaf": 5
+  },
+  "K": 4,
+  "elbow_k": 4,
+  "inertia": 7521.01473922715,
+  "silhouette": 0.6115919660991678,
+  "corr_grades": 0.8371697405958258,
+  "out_of_range": 0,
+  "features": [
+    "Admission grade",
+    "Previous qualification (grade)",
+    "Application order",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Course",
+    "Daytime/evening attendance"
+  ],
+  "cluster_features": [
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (without evaluations)"
+  ]
+}
